@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kalk package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kalk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-07 00:49+0000\n"
-"PO-Revision-Date: 2025-01-30 16:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -32,7 +33,7 @@ msgstr "toms.trasuns@posteo.net"
 #: qml/Main.qml:122
 #, kde-format
 msgid "Calculator"
-msgstr "Kalkulotors"
+msgstr "Kalkulators"
 
 #: main.cpp:51
 #, kde-format
@@ -40,15 +41,14 @@ msgid "Calculator for Plasma"
 msgstr "Kalkulators „Plasma“ darbvirsmai"
 
 #: main.cpp:53
-#, fuzzy, kde-format
-#| msgid "© 2020-2024 KDE Community"
+#, kde-format
 msgid "© 2020-2026 KDE Community"
-msgstr "© 2020—2024 KDE kopiena"
+msgstr "© 2020–2026 KDE kopiena"
 
 #: qalculateengine.cpp:114
 #, kde-format
 msgid "warning"
-msgstr "uzmanību"
+msgstr "brīdinājums"
 
 #: qalculateengine.cpp:114
 #, kde-format
@@ -68,7 +68,7 @@ msgstr "Atsaukt"
 #: qml/BinaryCalculator.qml:29 qml/CalculationPage.qml:51
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: qml/CalculationPage.qml:25 qml/HistoryView.qml:18
 #, kde-format
@@ -78,12 +78,12 @@ msgstr "Vēsture"
 #: qml/CalculationPage.qml:61
 #, kde-format
 msgid "Copy Input"
-msgstr ""
+msgstr "Kopēt ievadi"
 
 #: qml/CalculationPage.qml:71
 #, kde-format
 msgid "Copy Result"
-msgstr ""
+msgstr "Kopēt rezultātu"
 
 #: qml/CalculationPage.qml:81
 #, kde-format
@@ -98,7 +98,7 @@ msgstr "Notīrīt vēsturi"
 #: qml/HistoryView.qml:136
 #, kde-format
 msgid "History is empty"
-msgstr "Vēsture ir notīrīta"
+msgstr "Vēsture ir tukša"
 
 #: qml/HistoryView.qml:144
 #, kde-format
@@ -110,7 +110,7 @@ msgstr "Vai notīrīt visu vēsturi?"
 #, kde-format
 msgctxt "Deleted items cannot be recovered"
 msgid "This is permanent and cannot be undone"
-msgstr "Šo darbību nevarēs atsaukt"
+msgstr "Tas ir neatgriezeniski un nav atsaucams"
 
 #: qml/HistoryView.qml:160
 #, kde-format
@@ -159,7 +159,7 @@ msgstr "Leņķa vienība"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Default angle unit for trigonometric functions."
-msgstr "Noklusējuma leņķa vienība trigonometrijas funkcijām"
+msgstr "Noklusējuma leņķa vienība trigonometriskajām funkcijām."
 
 #: qml/SettingsPage.qml:41
 #, kde-format
@@ -207,43 +207,43 @@ msgstr "Parsēšanas režīms"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Expression evaluation order."
-msgstr "Izteiksmes izvērtēšanas kārtība."
+msgstr "Izteiksmes izvērtēšanas secība."
 
 #: qml/SettingsPage.qml:62
 #, kde-format
 msgctxt "@item:inlistbox Parsing mode"
 msgid "Adaptive"
-msgstr "Adaptīva"
+msgstr "Adaptīvs"
 
 #: qml/SettingsPage.qml:63
 #, kde-format
 msgctxt "@item:inlistbox Parsing mode"
 msgid "Conventional"
-msgstr "Konvencionāla"
+msgstr "Konvencionāls"
 
 #: qml/SettingsPage.qml:64
 #, kde-format
 msgctxt "@item:inlistbox Parsing mode"
 msgid "Implicit first"
-msgstr "Implicītā vispirms"
+msgstr "Netiešā reizināšana vispirms"
 
 #: qml/SettingsPage.qml:65
 #, kde-format
 msgctxt "@item:inlistbox Parsing mode"
 msgid "Chain"
-msgstr "Ķēde"
+msgstr "Ķēdes"
 
 #: qml/SettingsPage.qml:76
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Copy with separators"
-msgstr ""
+msgstr "Kopēt ar atdalītājiem"
 
 #: qml/SettingsPage.qml:77
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Include thousand separators when copying numbers."
-msgstr ""
+msgstr "Kopējot skaitļus, iekļaut tūkstošu atdalītājus."
 
 #: qml/SettingsPage.qml:90
 #, kde-format
@@ -259,154 +259,151 @@ msgstr "Kategorija"
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Acceleration"
-msgstr ""
+msgstr "Paātrinājums"
 
 #: unitmodel.cpp:113
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox trigonometric angle unit"
-#| msgid "Angle unit"
+#, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Angle"
-msgstr "Leņķa vienība"
+msgstr "Leņķis"
 
 #: unitmodel.cpp:114
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Area"
-msgstr ""
+msgstr "Laukums"
 
 #: unitmodel.cpp:115
-#, fuzzy, kde-format
-#| msgid "Binary Calculator"
+#, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Binary Data"
-msgstr "Binārais kalkulators"
+msgstr "Binārie dati"
 
 #: unitmodel.cpp:116
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Currency"
-msgstr ""
+msgstr "Valūta"
 
 #: unitmodel.cpp:117
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Density"
-msgstr ""
+msgstr "Blīvums"
 
 #: unitmodel.cpp:118
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Electrical Current"
-msgstr ""
+msgstr "Elektriskā strāva"
 
 #: unitmodel.cpp:119
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Electrical Resistance"
-msgstr ""
+msgstr "Elektriskā pretestība"
 
 #: unitmodel.cpp:120
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Energy"
-msgstr ""
+msgstr "Enerģija"
 
 #: unitmodel.cpp:121
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Force"
-msgstr ""
+msgstr "Spēks"
 
 #: unitmodel.cpp:122
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Frequency"
-msgstr ""
+msgstr "Frekvence"
 
 #: unitmodel.cpp:123
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Fuel Efficiency"
-msgstr ""
+msgstr "Degvielas patēriņš"
 
 #: unitmodel.cpp:124
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Length"
-msgstr ""
+msgstr "Garums"
 
 #: unitmodel.cpp:125
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Mass"
-msgstr ""
+msgstr "Masa"
 
 #: unitmodel.cpp:126
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Permeability"
-msgstr ""
+msgstr "Caurlaidība"
 
 #: unitmodel.cpp:127
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Power"
-msgstr ""
+msgstr "Jauda"
 
 #: unitmodel.cpp:128
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Pressure"
-msgstr ""
+msgstr "Spiediens"
 
 #: unitmodel.cpp:129
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Temperature"
-msgstr ""
+msgstr "Temperatūra"
 
 #: unitmodel.cpp:130
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Thermal Conductivity"
-msgstr ""
+msgstr "Siltumvadītspēja"
 
 #: unitmodel.cpp:131
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Thermal Flux"
-msgstr ""
+msgstr "Siltuma plūsma"
 
 #: unitmodel.cpp:132
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Thermal Generation"
-msgstr ""
+msgstr "Siltuma ģenerēšana"
 
 #: unitmodel.cpp:133
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Time"
-msgstr ""
+msgstr "Laiks"
 
 #: unitmodel.cpp:134
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Velocity"
-msgstr ""
+msgstr "Ātrums"
 
 #: unitmodel.cpp:135
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Volume"
-msgstr ""
+msgstr "Tilpums"
 
 #: unitmodel.cpp:136
 #, kde-format
 msgctxt "@item:inlistbox Category for unit conversion"
 msgid "Voltage"
-msgstr ""
+msgstr "Spriegums"
 
 #~ msgid "Cut"
 #~ msgstr "Izgriezt"
